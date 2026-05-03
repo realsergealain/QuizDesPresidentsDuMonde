@@ -1,0 +1,88 @@
+{
+  "title": "Quiz des presidents du monde",
+  "minimum_score": 7,
+  "success_message": "Bravo ! Tu connais bien les presidents actuels.",
+  "failure_message": "Pas grave. Relis la correction et recommence pour progresser.",
+  "questions": [
+    {
+      "question": "Qui est le president des Etats-Unis ?",
+      "category": "Amerique du Nord",
+      "difficulty": "Facile",
+      "choices": ["Donald Trump", "Joe Biden", "Barack Obama", "JD Vance"],
+      "correct_answer": "Donald Trump",
+      "explanation": "Donald Trump est le 47e president des Etats-Unis depuis le 20 janvier 2025."
+    },
+    {
+      "question": "Qui est le president de la France ?",
+      "category": "Europe",
+      "difficulty": "Facile",
+      "choices": ["Emmanuel Macron", "Gabriel Attal", "Francois Hollande", "Nicolas Sarkozy"],
+      "correct_answer": "Emmanuel Macron",
+      "explanation": "Emmanuel Macron est president de la Republique francaise et a ete reelu en 2022."
+    },
+    {
+      "question": "Qui est le president du Bresil ?",
+      "category": "Amerique du Sud",
+      "difficulty": "Facile",
+      "choices": ["Luiz Inacio Lula da Silva", "Jair Bolsonaro", "Michel Temer", "Fernando Haddad"],
+      "correct_answer": "Luiz Inacio Lula da Silva",
+      "explanation": "Luiz Inacio Lula da Silva, souvent appele Lula, est le president du Bresil."
+    },
+    {
+      "question": "Qui est la presidente du Mexique ?",
+      "category": "Amerique du Nord",
+      "difficulty": "Moyen",
+      "choices": ["Claudia Sheinbaum", "Xochitl Galvez", "Marcelo Ebrard", "Andres Manuel Lopez Obrador"],
+      "correct_answer": "Claudia Sheinbaum",
+      "explanation": "Claudia Sheinbaum est devenue presidente du Mexique le 1er octobre 2024."
+    },
+    {
+      "question": "Qui est le president de l'Ukraine ?",
+      "category": "Europe",
+      "difficulty": "Facile",
+      "choices": ["Volodymyr Zelenskyy", "Petro Porochenko", "Viktor Ianoukovytch", "Vitali Klitschko"],
+      "correct_answer": "Volodymyr Zelenskyy",
+      "explanation": "Volodymyr Zelenskyy est le president de l'Ukraine."
+    },
+    {
+      "question": "Qui est le president de l'Afrique du Sud ?",
+      "category": "Afrique",
+      "difficulty": "Moyen",
+      "choices": ["Cyril Ramaphosa", "Jacob Zuma", "Thabo Mbeki", "Nelson Mandela"],
+      "correct_answer": "Cyril Ramaphosa",
+      "explanation": "Cyril Ramaphosa est le president de l'Afrique du Sud."
+    },
+    {
+      "question": "Qui est la presidente de l'Inde ?",
+      "category": "Asie",
+      "difficulty": "Moyen",
+      "choices": ["Droupadi Murmu", "Indira Gandhi", "Pratibha Patil", "Sonia Gandhi"],
+      "correct_answer": "Droupadi Murmu",
+      "explanation": "Droupadi Murmu est la 15e presidente de l'Inde depuis le 25 juillet 2022."
+    },
+    {
+      "question": "Qui est le president de l'Argentine ?",
+      "category": "Amerique du Sud",
+      "difficulty": "Moyen",
+      "choices": ["Javier Milei", "Alberto Fernandez", "Mauricio Macri", "Sergio Massa"],
+      "correct_answer": "Javier Milei",
+      "explanation": "Javier Milei est le president de la Nation argentine."
+    },
+    {
+      "question": "Qui est le president de la Coree du Sud ?",
+      "category": "Asie",
+      "difficulty": "Difficile",
+      "choices": ["Lee Jae Myung", "Yoon Suk Yeol", "Moon Jae-in", "Han Duck-soo"],
+      "correct_answer": "Lee Jae Myung",
+      "explanation": "Lee Jae Myung est presente comme president de la Republique de Coree sur le site officiel presidentiel."
+    },
+    {
+      "question": "Qui est le president de l'Italie ?",
+      "category": "Europe",
+      "difficulty": "Difficile",
+      "choices": ["Sergio Mattarella", "Giorgia Meloni", "Mario Draghi", "Giuseppe Conte"],
+      "correct_answer": "Sergio Mattarella",
+      "explanation": "Sergio Mattarella est le president de la Republique italienne. Giorgia Meloni est cheffe du gouvernement."
+    }
+  ]
+}
